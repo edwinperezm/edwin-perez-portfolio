@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(open)",
+      "Exec(git remote)",
+      "Exec(git status)",
+      "Exec(npm install)",
+      "Exec(node)",
+      "Exec(npm view)",
+      "Exec(curl)",
+      "Exec(mkdir)",
+      "Exec(rm)",
+      "Exec(wc)",
+      "Exec(git checkout)",
+      "Exec(git apply)"
+    ]
+  }
+}
